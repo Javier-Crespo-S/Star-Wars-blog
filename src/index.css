@@ -1,0 +1,146 @@
+body {
+  background-image: url('https://img1.wallspic.com/crops/5/6/7/5/6/165765/165765-star_wars-darth_vader-promocion_del_episodio_9_de_bad_batch-las_pelculas_de_disney-episodio-3840x2160.jpg');
+  background-size: cover;
+ 
+}
+
+.navbar {
+  background-image: url('https://i.pinimg.com/736x/44/00/09/440009ad5b6ac21470eadc2bee2baae6.jpg') ;
+  background-color: #000000;
+  height: 180px
+} 
+
+.navbar img {
+  width: 250px;
+  border: white 2px solid ;
+}
+.navbar-logo {
+  margin-left: 400px
+}
+
+.button-favorites {
+  margin-right: 400px;
+  padding: 10px;
+  width: 260px;
+  height: 100px;
+  font-size: 40px;
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+  border: white 2px solid ;
+}
+
+.button-favorites:hover {
+  background-color: rgb(233, 220, 44);
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu {
+  background-color: rgba(0, 0, 0, 0.8);
+  border: none;
+  border-radius: 12px;
+  min-width: 200px;
+}
+.dropdown-menu .dropdown-item {
+  color: yellow;
+  font-weight: bold;
+}
+
+.dropdown-toggle {
+  background-color: transparent;
+  border: none;
+  border-radius: 12px;
+  background-size: contain;
+  border: none;
+}
+
+.dropdown-toggle:after {
+  display: none
+}
+
+.button-favorites img {
+  margin-left: 10px;
+  width: 65px;
+  height: 65px; 
+}
+
+h1 {
+  display: inline-block;
+  background-color: #000000;
+  margin-top: 250px;
+  margin-left: 30px;
+  color:rgb(233, 220, 44);
+  font-size: 60px;
+}
+
+h2 {
+  margin: 30px;
+  color:rgb(233, 220, 44)
+  
+}
+
+.content-row {
+  margin: 20px;
+  padding-bottom: 10px;
+}
+
+.card {
+  width: 300px;
+  min-width: 250px;
+  height: 500px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+}
+
+.card-img-container {
+  padding: 0.5rem;
+  width: 100%;
+  height: 250px;      
+  overflow: hidden;
+  background: #000000e3;    
+}
+
+.card-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  object-position: top;
+}
+
+.card-body {
+  padding: 12px;
+  color: #000;
+  background-color: rgba(173, 172, 172, 0.37);
+}
+
+.card-footer {
+  background-color: rgba(173, 172, 172, 0.37);
+}
+
+.modal {   
+    display: block; 
+    position: fixed; 
+    z-index: 1050; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    overflow: auto; 
+    background-color: rgb(0,0,0); 
+    background-color: rgba(0,0,0,0.4); 
+}
+
+.modal-content{
+    gap: 20px;
+    background-color: #fefefeb9;
+    margin: 15% auto; 
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%; 
+}
